@@ -1,0 +1,21 @@
+# WordPress
+wp-config.php
+wp-content/uploads/
+
+# Node
+node_modules/
+npm-debug.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Build
+*.zip
+dist/
